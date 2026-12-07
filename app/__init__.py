@@ -1,6 +1,9 @@
 import os
+
 from flask import Flask
+
 from .routes import main_bp
+
 
 def create_app() -> Flask:
     app = Flask(__name__)
